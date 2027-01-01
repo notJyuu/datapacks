@@ -1,108 +1,125 @@
 # 🛠️ JyuuTech Datapacks
 
-A collection of datapacks designed to make nearly **every item renewable or farmable** in **Survival Mode**, while somewhat preserving game balance with a minimal performance impact.
+A datapack designed to make nearly **every item renewable or farmable** in **Survival Mode**, while somewhat preserving game balance with a minimal performance impact.
 
-## 📦 Included Datapacks
+> This branch is for **Minecraft 26.4**. See **Compatibility** below for older versions.
 
-| Datapack                       | Description                                                                                                           |
-| ------------------------------ | --------------------------------------------------------------------------------------------------------------------- |
-| **`some_renewable_resources`** | Adds new mechanics, recipes, and mob drops to make formerly non-renewable items renewable in survival.                |
-| **`discs_pattern_crafting`**   | Adds recipes for rare banner patterns and music discs to make them obtainable without structure RNG.                  |
-| **`lightning_conversion`**     | Adds new lightning-based transformations for mobs to unlock rare variants through automation or weather manipulation. |
+## 📦 Included Datapack
+
+| Datapack              | Description                                                                                                                                   |
+| --------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| **`renewables_base`** | Adds recipes, mob drops, mob spawns, villager gifts, and a wandering trader offer to make formerly non-renewable items renewable in survival. |
+
+`renewables_base` replaces `some_renewable_resources`, `discs_pattern_crafting`, and `lightning_conversion` from older versions.
 
 ---
 
 ## 🧰 Installation
 
-1. Download the desired datapack `.zip` file(s).
-3. Place them in your world save under:
+1. Download this branch (**Code → Download ZIP**) and extract it.
+2. Place the `renewables_base` folder in your world save under:
    `/.minecraft/saves/YourWorld/datapacks/`
-4. Enter the world and run `/reload`
+3. Open the world. If it was already open, close and reopen it.
+   (`/reload` is not enough, because trades and structure spawns only load when the world starts)
 
 ---
 
 ## ⚙️ Compatibility
 
-* ✅ Minecraft Java Edition: 1.21+
+* ✅ Minecraft Java Edition: 26.4 and 26.4.1
+* ❌ Does not load on 26.3 or older. For older versions, use the [`1.21.11`](https://github.com/notJyuu/datapacks/tree/1.21.11) or [`main`](https://github.com/notJyuu/datapacks/tree/main) branch
 * ❌ May not work for modded environments that change vanilla gameplay interactions
-* ⚠️ May conflict with other datapacks that modify villager trades, crafting recipes, or loot tables
+* ⚠️ May conflict with other datapacks that modify villager gifts, loot tables, or the bastion remnant and ocean monument structures
 
 ---
 
 ## 📜 Feature Overview
 
-### 📁 `some_renewable_resources`
+### 🧱 Blocks & Items
 
-#### Blocks & Items
-
-* **Spore Blossoms** – May appear in wandering trader offers (50% chance)
+* **Spore Blossoms** – May appear in wandering trader offers (3 Emeralds each, about a 6% chance per trader)
 * **Tall Grass & Large Ferns** – Can be collected via shears from the bottom block
 * **Dead Bushes** – Smelt from tall flowers (Peony, Lilac, Rose Bush)
-* **Suspicious Blocks** – Can be duplicated via crafting with gravel/sand
+* **Suspicious Blocks** – 1 Suspicious Sand/Gravel + 1 Sand/Gravel + 1 Brick → 2 Suspicious Sand/Gravel
   (Initial source: bubble columns or cobweb delay)
-* **Raw Ore Recipes** – Craft ores using ingots/raw items + flint
-  (Coal, Iron, Gold, Diamond, Lapis, Emerald, Redstone, Copper, etc.)
+* **Raw Ores** – 2 Ingots + 1 Flint → 2 Raw Ore (Copper, Iron, Gold)
+* **Ore Blocks** – Craftable with Stone, or with Deepslate for the deepslate variants
+  * Coal, Iron, Gold, Diamond, Emerald: 4 Coal/Raw Ore/Gems + 5 Stone
+  * Lapis, Redstone: 4 Lapis/Redstone Blocks + 5 Stone
+  * Copper: 2 Raw Copper + 2 Blocks of Raw Copper + 5 Stone
+  * Nether Gold, Nether Quartz: 4 Raw Gold/Quartz + 5 Netherrack
 * **Deepslate** – Smelt from smooth stone
-* **Deepslate Variants** – Use deepslate instead of stone for ore recipes
 * **General Blocks**
-
-  * Tuff: 2 Andesite + 2 Deepslate → 4 Tuff
-  * Calcite: 2 Dripstone + 2 Quartz → 4 Calcite
+  * Tuff: 2 Andesite + 2 Cobbled Deepslate → 4 Tuff
+  * Calcite: 2 Dripstone Blocks + 2 Quartz → 4 Calcite
+  * Cinnabar: 2 Redstone Blocks + 2 Sulfur → 4 Cinnabar
   * Netherrack: 2 Nether Wart Blocks + 2 Deepslate → 4 Netherrack
   * Gilded Blackstone: 1 Blackstone + 8 Gold Nuggets
+  * Chiseled Soulshale: 1 Sculk Catalyst + 8 Soul Sand → 8 Chiseled Soulshale
+* **Budding Amethyst** – Blast an Amethyst Block (takes over 8 minutes)
 * **Horse Armor** – Craftable (Copper, Iron, Gold, Diamond) using 6 ingots/gems + 1 Saddle
-* **Nautilus Armor** – Craftable (Copper, Iron, Gold, Diamond) using 8 ingots/gems
-* **Pottery Sherds** – Gifted by masons, based on biome
-* **Enchanted Books** – Gifted by librarians, includes rare books like *Swift Sneak* & *Wind Burst*
+* **Nautilus Armor** – Craftable (Copper, Iron, Gold, Diamond) using 8 ingots/gems + 1 Nautilus Shell
 * **Echo Shards** – 1 Sculk Catalyst + 8 Amethyst Shards → 8 Echo Shards
 * **Disc Fragments** – 9 from a Music Disc "5"
 * **Heart of the Sea** – 1 Nether Star + 4 Buckets of Fish (Cod, Salmon, Tropical, Pufferfish)
-* **Heavy Core** – 1 Nether Star + 8 Obsidian
+* **Heavy Core** – Blast a Netherite Block (takes over 16 minutes)
 * **Enchanted Golden Apple** – Crafted from Golden Apple + 4 Gold Blocks + 4 Diamond Blocks
   *(Endgame content; encourages automated wither & gold farming)*
 
-#### Mob Drops & Behavior
+### 🎁 Hero of the Village Gifts
 
-* **Piglin Brutes** – Chance to drop **Ancient Debris** (Looting affects chance)
-* **Ender Dragon** – Drops **Elytra**, **Dragon Head**, and 1⁄5 chance for **Dragon Egg**
-* **Wither** – Drops **Diamonds** in addition to Nether Star
-* **Husks** – Drop **Sand** on death (alternative to gravity duping, still avaliable)
+* **Librarians** – May gift enchanted books, including rare ones like *Swift Sneak* & *Wind Burst*
+* **Masons** – May gift pottery sherds, based on the biome they are in
 
----
+| Biome                                                                             | Sherds                                               |
+| --------------------------------------------------------------------------------- | ---------------------------------------------------- |
+| Desert                                                                            | Archer, Arms Up, Brewer, Miner, Prize, Skull         |
+| Warm Ocean                                                                        | Angler, Shelter, Snort                               |
+| Cold Ocean, Deep Cold Ocean                                                       | Blade, Explorer, Mourner, Plenty                     |
+| Jungle, Taiga, Snowy Taiga, Old Growth Birch Forest, Old Growth Pine/Spruce Taiga | Burn, Danger, Friend, Heart, Heartbreak, Howl, Sheaf |
+| Any other biome                                                                   | Flow, Guster, Scrape                                 |
 
-### 📁 `discs_pattern_crafting`
+### 🐉 Mob Drops & Spawns
 
-#### Banner Patterns
+* **Piglin Brutes** – Rarely spawn in **Bastion Remnants**, with a 5% chance to drop **Ancient Debris** when killed by a player (up to 20% with Looting III)
+* **Elder Guardians** – Rarely spawn in **Ocean Monuments**, making **Sponges** and the **Tide Armor Trim** renewable
+* **Ender Dragon** – 50% chance for a **Dragon Head**, 10% for **Elytra**, and 10% for a **Dragon Egg**
+* **Wither** – May drop **Diamonds** in addition to Nether Star (Looting increases the amount)
+* **Husks** – May drop **Sand** on death (alternative to gravity duping, still available)
 
-* **Globe Banner** – Now has a crafting recipe for consistency
-* **Flow**, **Guster**, **Snout** – Previously vault/structure-exclusive; now craftable
+### 🏳️ Banner Patterns
 
-#### Music Discs (Craftable)
+* **Flow** – 1 Paper + 1 Nautilus Shell
+* **Guster** – 1 Paper + 1 Wind Charge
+* **Snout** – 1 Paper + 1 Piglin Head
 
-* `music_disc_5` – Previously only crafted via disc fragments
-* `music_disc_creator` – Previously obtained from ominous vaults
-* `music_disc_creator_music_box` – Previously from trial chamber pots
-* `music_disc_otherside` – Loot chest exclusive
-* `music_disc_pigstep` – Bastion exclusive
-* `music_disc_precipice` – Vault exclusive
-* `music_disc_relic` – Previously from brushing suspicious gravel
+The **Globe** recipe is disabled, since cartographers already sell it.
+
+### 🎵 Music Discs (Craftable)
+
+Each recipe is 8 of one item around 1 of another.
+
+| Disc                           | Recipe                              | Vanilla source                            |
+| ------------------------------ | ----------------------------------- | ----------------------------------------- |
+| `music_disc_5`                 | 8 Flint + 1 Echo Shard              | Disc fragments                            |
+| `music_disc_bounce`            | 8 Flint + 1 Sulfur                  | Mineshaft chests                          |
+| `music_disc_creator`           | 8 Raw Copper + 1 Glowstone Dust     | Ominous vaults                            |
+| `music_disc_creator_music_box` | 8 Copper Ingots + 1 Glowstone Dust  | Trial chamber pots                        |
+| `music_disc_flurry`            | 8 Ice Balls + 1 Ice Crystal         | Igloo chests                              |
+| `music_disc_otherside`         | 8 Flint + 1 Blue Orchid             | Dungeon, stronghold & ancient city chests |
+| `music_disc_pigstep`           | 8 Nether Brick items + 1 Gold Ingot | Bastion chests                            |
+| `music_disc_precipice`         | 8 Flint + 1 Raw Copper              | Vaults                                    |
+| `music_disc_relic`             | 8 Brick items + 1 Diamond           | Brushing suspicious gravel                |
 
 **Note:** Discs already obtainable through vanilla survival means were intentionally excluded from crafting recipes.
 
 ---
 
-### ⚡ `lightning_conversion`
-
-* **Piglins → Piglin Brutes** when struck by lightning
-* **Guardians → Elder Guardians** when struck by lightning
-
----
-
 ## 🧪 Known Issues
 
+* These items need one found copy before you can make more:
+  * **Smithing Templates** (except Tide) – duplicated with the vanilla recipe
+  * **Abandoned Camp, Buried Ancient City, Buried Mineshaft, Buried Treasure, Desert Pyramid, and Warm Ocean Ruins Maps** – can be cloned, but every clone leads to the same place
+  * **Suspicious Blocks**
 * Suspicious blocks placed by players do **not** drop loot when brushed (vanilla behavior)
 * Several items are technically renewable with 129+ players in the vanilla game through the use of vaults. The focus of this datapack is for everything to be possible in singleplayer.
-
-
-## ⚙️ Future Updates
-* snapshot 26.1 addedd data-driven trades, old wandering trader functions will be obsolete
