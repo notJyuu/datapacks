@@ -1,4 +1,4 @@
-# JyuuTech Datapacks
+# Renewables Datapack
 
 `renewables_base` is a datapack that makes non-renewable survival items renewable through recipes, mob drops, mob spawns, villager gifts, and trades.
 
