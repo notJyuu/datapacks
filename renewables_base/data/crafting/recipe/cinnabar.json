@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "building",
+        "group": "cinnabar",
+	"pattern": [
+		"-#",
+		"#-"
+	],
+	"key": {
+		"-": "minecraft:redstone_block",
+		"#": "minecraft:sulfur"
+	},
+	"result": {
+		"id": "minecraft:cinnabar",
+		"count": 4
+	}
+}

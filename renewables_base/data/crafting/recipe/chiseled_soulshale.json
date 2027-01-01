@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "SSS",
+    "SCS",
+    "SSS"
+  ],
+  "key": {
+    "S": "minecraft:soul_sand",
+    "C": "minecraft:sculk_catalyst"
+  },
+  "result": {
+    "id": "minecraft:chiseled_soulshale",
+    "count": 8
+  }
+}

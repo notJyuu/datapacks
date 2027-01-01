@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "building",
+	"group": "calcite",
+	"pattern": [
+		"-#",
+		"#-"
+	],
+	"key": {
+		"-": "minecraft:dripstone_block",
+		"#": "minecraft:quartz"
+	},
+	"result": {
+		"id": "minecraft:calcite",
+		"count": 4
+	}
+}

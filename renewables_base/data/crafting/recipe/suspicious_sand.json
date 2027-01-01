@@ -1,0 +1,12 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        "minecraft:sand",
+        "minecraft:brick",
+        "minecraft:suspicious_sand"
+    ],
+    "result": {
+        "id": "minecraft:suspicious_sand",
+        "count": 2
+    }
+}

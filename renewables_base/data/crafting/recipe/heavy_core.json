@@ -1,0 +1,9 @@
+{
+    "type": "minecraft:blasting",
+    "ingredient": "minecraft:netherite_block",
+    "result": {
+        "id": "minecraft:heavy_core"
+    },
+    "experience": 10,
+    "cookingtime": 20000
+}

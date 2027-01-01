@@ -1,0 +1,12 @@
+{
+  "wants": {
+    "id": "minecraft:emerald",
+    "count": 3
+  },
+  "gives": {
+    "id": "minecraft:spore_blossom",
+    "count": 1
+  },
+  "max_uses": 8,
+  "xp": 1
+}

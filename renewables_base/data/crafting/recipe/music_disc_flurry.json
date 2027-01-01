@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BBB",
+    "BCB",
+    "BBB"
+  ],
+  "key": {
+    "B": "minecraft:ice_ball",
+    "C": "minecraft:ice_crystal"
+  },
+  "result": {
+    "id": "minecraft:music_disc_flurry",
+    "count": 1
+  }
+}

@@ -1,0 +1,9 @@
+{
+    "type": "minecraft:blasting",
+    "ingredient": "minecraft:amethyst_block",
+    "result": {
+        "id": "minecraft:budding_amethyst"
+    },
+    "experience": 1,
+    "cookingtime": 10000
+}
