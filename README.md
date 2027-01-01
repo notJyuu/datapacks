@@ -5,7 +5,7 @@
 ## Compatibility
 
 - Minecraft Java Edition 26.4 and 26.4.1
-- Does not load on 26.3 or older. Use the [1.21.11](https://github.com/notJyuu/datapacks/tree/1.21.11) or [main](https://github.com/notJyuu/datapacks/tree/main) branch for older versions.
+- Does not load on 26.3 or older. For older versions, use the [1.21.11](https://github.com/notJyuu/datapacks/tree/1.21.11) branch or the [archive-1.21](https://github.com/notJyuu/datapacks/tree/archive-1.21) branch (1.21 to 1.21.8).
 - May conflict with datapacks that change villager gifts, loot tables, bastion remnants, or ocean monuments.
 
 ## Installation
